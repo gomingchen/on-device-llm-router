@@ -1,0 +1,28 @@
+# Model weights: large, and downloaded separately
+*.gguf
+*.safetensors
+*.bin
+models/
+
+# Secrets
+.env
+*.key
+
+# llama-server logs from run_all.py
+server_*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw downloaded datasets
+data/raw/
